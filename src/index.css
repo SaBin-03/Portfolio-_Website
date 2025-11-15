@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+body{background-color: black;}
+
+#fontnav {
+  font-family: "Roboto", sans-serif;
+  background: rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  color: white;
+}
+#menu {
+  background-color: rgb(34, 33, 33);
+}
+#cardimg {
+  transition: all 0.5s ease-in-out;
+}
+
+#cardimg:hover {
+  /* filter: blur(4px); */
+  transform: scale(1.1); /* optional zoom-in effect */
+}
+#projectBox {
+  background: linear-gradient(145deg, #252525, #000000);
+  box-shadow: 10px 10px 16px #1b1b1b, -8px -8px 16px #1a1a1a;
+}
+
+#slider{
+  animation: movex 30s linear infinite;
+}
+
+@keyframes movex {
+  from{
+    transform: translateX(0);
+  }
+  to{
+    transform: translateX(-100%);
+  }
+}
+
+#marqueeBox::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(to left,transparent,rgb(32, 32, 32));
+    width: 100px;
+    height: 100%;
+    z-index: 2;
+}
+#marqueeBox::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: linear-gradient(to right,transparent,rgb(32, 32, 32));
+    width: 100px;
+    height: 100%;
+    z-index: 2;
+}
